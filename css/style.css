@@ -208,3 +208,11 @@ button:disabled {
     }
 
 }
+
+/* Controle de áudio permanente */
+.audio-toggle {
+    width: auto;
+    margin: 12px auto;
+    padding: 8px 14px;
+    font-size: .8rem;
+}
